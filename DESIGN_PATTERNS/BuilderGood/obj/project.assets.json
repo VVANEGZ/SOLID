@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\gvane\\OneDrive\\Escritorio\\UNIVERSIDAD\\5TO SEMESTRE\\TECNOLOGÍA\\SOLID\\BuilderGood\\BuilderGood.csproj",
+      "projectUniqueName": "C:\\Users\\gvane\\OneDrive\\Escritorio\\UNIVERSIDAD\\5TO SEMESTRE\\TECNOLOGÍA\\SOLID\\DESIGN_PATTERNS\\BuilderGood\\BuilderGood.csproj",
       "projectName": "BuilderGood",
-      "projectPath": "C:\\Users\\gvane\\OneDrive\\Escritorio\\UNIVERSIDAD\\5TO SEMESTRE\\TECNOLOGÍA\\SOLID\\BuilderGood\\BuilderGood.csproj",
+      "projectPath": "C:\\Users\\gvane\\OneDrive\\Escritorio\\UNIVERSIDAD\\5TO SEMESTRE\\TECNOLOGÍA\\SOLID\\DESIGN_PATTERNS\\BuilderGood\\BuilderGood.csproj",
       "packagesPath": "C:\\Users\\gvane\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\gvane\\OneDrive\\Escritorio\\UNIVERSIDAD\\5TO SEMESTRE\\TECNOLOGÍA\\SOLID\\BuilderGood\\obj\\",
+      "outputPath": "C:\\Users\\gvane\\OneDrive\\Escritorio\\UNIVERSIDAD\\5TO SEMESTRE\\TECNOLOGÍA\\SOLID\\DESIGN_PATTERNS\\BuilderGood\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

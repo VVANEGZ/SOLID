@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SingletonExpo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c654f17284fdc75b622e3370949743032db0372b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fb851dabd93a415c8237b5abd3a96be31793e55b")]
 [assembly: System.Reflection.AssemblyProductAttribute("SingletonExpo")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SingletonExpo")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
