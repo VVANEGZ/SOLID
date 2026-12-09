@@ -32,25 +32,15 @@ public class Casa
     }
 
     public Casa(int pisos)
-    {
-        :this(pisos, "Blanco"){ }
-    }
+        : this(pisos, "Blanco") { }
     public Casa(int pisos, string color)
-    {
-        :this(pisos, color, true){ }
-    }
+        : this(pisos, color, true) { }
     public Casa(int pisos, string color, bool techo)
-    {
-        :this(pisos, color, techo, false){ }
-    }
+        : this(pisos, color, techo, false) { }
     public Casa(int pisos, string color, bool techo, bool garage)
-    {
-        :this(pisos, color, techo, garage, false){ }
-    }
+        : this(pisos, color, techo, garage, false) { }
     public Casa(int pisos, string color, bool techo, bool garage, bool alberca)
-    {
-        :this(pisos, color, techo, garage, alberca, false){ }
-    }
+        : this(pisos, color, techo, garage, alberca, false) { }
     public void Mostrar()
     {
         System.Console.WriteLine($"Casa con {Pisos} pisos | Color {Color}");
@@ -71,7 +61,7 @@ public class Casa
     }
     public class CasaGarageYAlberca : Casa
     {
-        public class CasaConGarageYAlberca(int pisos, string color)
+        public CasaGarageYAlberca(int pisos, string color)
         : base(pisos, color, true, true, true, false){}
     }
 
@@ -84,11 +74,11 @@ public class Casa
             c.TieneTecho = true;
             c.TieneJardin = true;
             c.TieneGarage= true;
-            if(c.Pisos <=0|| c.TieneTecho)
+            if(c.Pisos <=0|| !c.TieneTecho)
             {
                 throw new Exception("Casa invalida");
-                return c;
             }
+            return c;
         }
         static Casa ConstruirCasaVacacional()
         {
@@ -96,12 +86,12 @@ public class Casa
             c.Color ="Beige";
             c.TieneTecho = true;
             c.TieneJardin = true;
-            c.TieneGarage= true;
-            if(c.Pisos <=0|| c.TieneTecho)
+            c.TieneAlberca = true;
+            if(c.Pisos <=0|| !c.TieneTecho)
             {
                 throw new Exception("Casa invalida");
-                return c;
             }
+            return c;
         }
 
         static void Main()

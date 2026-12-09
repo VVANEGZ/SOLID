@@ -5,13 +5,13 @@ public class Inventario
     {
         _almacen = almacen;
     }
-    public bool RegistrarProducto(string nombre, int codigo, double precio, int cantidad)
+    public bool RegistrarProducto(string nombre, double precio, int codigo, int cantidad)
     {
-        if(_almacen.BuscarProducto(codigo)!= null)
+        if(_almacen.BuscarProducto(codigo) == null)
         {
             Producto nuevo = new Producto(nombre, codigo, precio, cantidad);
             _almacen.AgregarProducto(nuevo);
-            System.Console.WriteLine($"Producto agregado cone exito{nombre} con {cantidad} ");
+            System.Console.WriteLine($"Producto agregado con exito {nombre} con {cantidad} ");
             return true;
         } return false;
     }
